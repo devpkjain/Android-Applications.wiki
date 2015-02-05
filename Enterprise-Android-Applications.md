@@ -32,10 +32,18 @@
 * Continuous Integration using Circle CI
 * Jenkins 
 * Ant For Native Android + NDK source code compilation
+* Automatic Build Deployment using HockeyApp
 
 ## Code Quality
-* Java
-* Java
+* Clean Code
+* Proper Commenting
+* Code Refracting
+* Automated Code Review Tools
+* Merging Pull Requests after code Review
+* Unit Testing
+* Using Robotium & RoboElectric for test automation
+* Unit Testing & Test Instrumentation
+
 ## Programming Languages
 * Java
 * JavaScript
