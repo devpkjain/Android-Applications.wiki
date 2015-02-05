@@ -29,6 +29,8 @@
 * Dagger2 for Dependency Injunction
 * Expresso
 * Mockito
+* Timber
+* Universal Image Loaders
 
 ## Build Systems
 * Gradle based compilation
