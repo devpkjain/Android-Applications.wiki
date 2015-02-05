@@ -26,6 +26,9 @@
 * Sliding Menu
 * Facebook
 * Twitter
+* Dagger2 for Dependency Injunction
+* Expresso
+* Mockito
 
 ## Build Systems
 * Gradle based compilation
