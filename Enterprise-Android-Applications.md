@@ -26,6 +26,7 @@
 
 ## IDE
 * Android Studio
+* IntelliJ IDEA
 * Eclipse
 * Visual Studio
 
