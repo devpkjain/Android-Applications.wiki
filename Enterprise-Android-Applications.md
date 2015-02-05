@@ -18,6 +18,21 @@
 * BlackBerry
 * Brew
 
+## Libraries Used
+* Retrofit
+* OkHttp
+* RxJava
+* ActionBar
+* Sliding Menu
+* Facebook
+* Twitter
+
+## Build Systems
+* Gradle based compilation
+* Continuous Integration using Circle CI
+* Jenkins 
+* Ant For Native Android + NDK source code compilation
+
 ## Programming Languages
 * Java
 * JavaScript
