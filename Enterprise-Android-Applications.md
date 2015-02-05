@@ -33,6 +33,9 @@
 * Jenkins 
 * Ant For Native Android + NDK source code compilation
 
+## Code Quality
+* Java
+* Java
 ## Programming Languages
 * Java
 * JavaScript
